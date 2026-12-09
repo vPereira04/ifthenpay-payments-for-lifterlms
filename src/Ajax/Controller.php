@@ -97,7 +97,7 @@ final class Controller {
 		$key = $this->post_text( 'backoffice_key' );
 
 		if ( 1 !== preg_match( self::BACKOFFICE_KEY_FORMAT, $key ) ) {
-			wp_send_json_error( array( 'message' => __( "That doesn't look like a Backoffice Key. It has the format 0000-0000-0000-0000.", 'ifthenpay-payments-for-lifterlms' ) ), 400 );
+			wp_send_json_error( array( 'message' => __( 'Invalid Backoffice Key...', 'ifthenpay-payments-for-lifterlms' ) ), 400 );
 		}
 
 		if ( ! $this->sync->connect( $key ) ) {

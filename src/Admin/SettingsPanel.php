@@ -612,8 +612,8 @@ JS;
 				<div class="llms-modal-content iftp-llms-modal__body">
 					<p id="iftp-llms-connect-intro"><?php esc_html_e( "Paste the Backoffice Key from your ifthenpay account. We use it to load your Gateway Keys and payment methods. It's never shown again on this page.", 'ifthenpay-payments-for-lifterlms' ); ?></p>
 					<label class="iftp-llms-modal__label" for="iftp-llms-backoffice-key"><?php esc_html_e( 'Backoffice Key', 'ifthenpay-payments-for-lifterlms' ); ?></label>
-					<input type="text" id="iftp-llms-backoffice-key" class="iftp-llms-modal__input" placeholder="0000-0000-0000-0000" autocomplete="off" spellcheck="false" inputmode="numeric" aria-describedby="iftp-llms-backoffice-key-help iftp-llms-connect-message" />
-					<p class="description" id="iftp-llms-backoffice-key-help"><?php esc_html_e( 'The 16-digit key from your ifthenpay Backoffice.', 'ifthenpay-payments-for-lifterlms' ); ?></p>
+					<input type="text" id="iftp-llms-backoffice-key" class="iftp-llms-modal__input" placeholder="<?php esc_attr_e( 'Insert your Backoffice Key here...', 'ifthenpay-payments-for-lifterlms' ); ?>" autocomplete="off" spellcheck="false" inputmode="numeric" aria-describedby="iftp-llms-backoffice-key-help iftp-llms-connect-message" />
+					<p class="description" id="iftp-llms-backoffice-key-help"><?php esc_html_e( 'The key from your ifthenpay Backoffice.', 'ifthenpay-payments-for-lifterlms' ); ?></p>
 					<p class="iftp-llms-modal__message" id="iftp-llms-connect-message" role="alert"></p>
 				</div>
 				<div class="iftp-llms-modal__footer">
